@@ -1,1 +1,0 @@
-import './demos/full.js';
